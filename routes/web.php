@@ -5,7 +5,7 @@ use App\Http\Controllers\studentController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return ('<h1> welcome mr Rashed </h1>');
+    return view ('layout.erp.app'); #aita amra rakbo na
 });
 Route::get('/rashed', function () {
    $student =["Naddem","Masud"];
@@ -35,6 +35,16 @@ Route::post("save", "save");
 Route::delete("delete/{id}", "delete");
 Route::get("edit/{id}", "edit");
 Route::post("update/{id}", "update");
+});
+
+
+
+
+Route::get('/', function () {
+    return view("pages.erp.dashboard.index");
+});
+Route::get('/test', function () {
+    return view("pages.erp.dashboard.test");
 });
 
 
