@@ -25,7 +25,7 @@
       <th scope="col">email</th>
       <th scope="col">phone</th>
       <th scope="col">address</th>
-      {{-- <th scope="col">photo</th> --}}
+      <th scope="col">photo</th>
       <th scope="col">Action</th>
     </tr>
   </thead>
@@ -37,7 +37,8 @@
       <td>{{$customer->email}}</td>
       <td>{{$customer->phone}}</td>
       <td>{{$customer->address}}</td>
-      {{-- <td>{{$customer->photo}}</td> --}}
+      <td>{{$customer->photo}}</td>
+      <td> <img src="{{asset("storage/photo/customer" )}}/{{$customer->photo}}" alt="" srcset="" width="50"></td>
       <td class="btn btn-group">
          <a class="btn btn-secondary" href="{{URL("customer/edit", $customer->id)}}">Edit</a>
 

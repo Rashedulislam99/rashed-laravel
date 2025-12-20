@@ -3,6 +3,7 @@
 namespace Database\Seeders;
 
 use App\Models\Customer;
+use App\Models\Product;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -18,11 +19,11 @@ class DatabaseSeeder extends Seeder
     {
         //  $this->call([
         //   CustomerSeeder::class,
-        
+
         //  ]);
 
-        Customer::factory(50)->create();
-        
+        Product::factory(15)->create();
+
 
         // User::factory()->create([
         //     'name' => 'Test User',
